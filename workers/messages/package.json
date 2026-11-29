@@ -13,6 +13,6 @@
     "mustache": "4.2.0"
   },
   "devDependencies": {
-    "wrangler": "4.81.1"
+    "wrangler": "4.169.1"
   }
 }
